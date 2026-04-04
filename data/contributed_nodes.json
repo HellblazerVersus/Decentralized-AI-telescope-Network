@@ -1,0 +1,26 @@
+[
+  {
+    "id": "holder-vn-02",
+    "latitude": 16.0471,
+    "longitude": 108.2068,
+    "status": "active",
+    "owner": "Astronomer Two",
+    "source": "contributed"
+  },
+  {
+    "id": "node-sigma",
+    "latitude": 30.530905598089642,
+    "longitude": 76.67057365319619,
+    "status": "active",
+    "owner": "Vishesh Sinha",
+    "source": "contributed"
+  },
+  {
+    "id": "node-gamma",
+    "latitude": 30.530861,
+    "longitude": 76.67056199999999,
+    "status": "active",
+    "owner": "Vishesh Sinha",
+    "source": "contributed"
+  }
+]

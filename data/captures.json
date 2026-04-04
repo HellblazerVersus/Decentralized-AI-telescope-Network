@@ -1,0 +1,251 @@
+[
+  {
+    "id": "e187f99f-0f9d-42cc-9ddd-873b01a61933",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T14:35:11.756912+00:00",
+    "raw_path": "images/e187f99f-0f9d-42cc-9ddd-873b01a61933_raw.jpg",
+    "processed_path": "processed/e187f99f-0f9d-42cc-9ddd-873b01a61933_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "8865546c-6d61-4e18-a70e-245264557f5a",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T14:35:11.756912+00:00",
+    "raw_path": "images/8865546c-6d61-4e18-a70e-245264557f5a_raw.jpg",
+    "processed_path": "processed/8865546c-6d61-4e18-a70e-245264557f5a_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "8804cb2e-797d-42e1-a64c-eb6c1d629f12",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T16:26:00.214825+00:00",
+    "raw_path": "images/8804cb2e-797d-42e1-a64c-eb6c1d629f12_raw.jpg",
+    "processed_path": "processed/8804cb2e-797d-42e1-a64c-eb6c1d629f12_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "de392fad-af57-4adf-bcbd-fb470fab4009",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T16:26:00.214825+00:00",
+    "raw_path": "images/de392fad-af57-4adf-bcbd-fb470fab4009_raw.jpg",
+    "processed_path": "processed/de392fad-af57-4adf-bcbd-fb470fab4009_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "32a56bad-f768-4a3b-825c-ae52cc71fd31",
+    "node_id": "holder-vn-02",
+    "captured_at": "2026-04-03T19:33:00.915150+00:00",
+    "raw_path": "images/32a56bad-f768-4a3b-825c-ae52cc71fd31_raw.jpg",
+    "processed_path": "processed/32a56bad-f768-4a3b-825c-ae52cc71fd31_processed.jpg",
+    "detection_count": 1,
+    "source": "contributed"
+  },
+  {
+    "id": "56e08477-cb11-4677-b1f1-0077b90e1eda",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:00:34.601731+00:00",
+    "raw_path": "images/56e08477-cb11-4677-b1f1-0077b90e1eda_raw.webp",
+    "processed_path": "processed/56e08477-cb11-4677-b1f1-0077b90e1eda_processed.jpg",
+    "detection_count": 40,
+    "source": "contributed"
+  },
+  {
+    "id": "01f0449e-c5b9-48a1-b633-ccffb5585240",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T20:11:45.762351+00:00",
+    "raw_path": "images/01f0449e-c5b9-48a1-b633-ccffb5585240_raw.jpg",
+    "processed_path": "processed/01f0449e-c5b9-48a1-b633-ccffb5585240_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "56bb1aed-c4d7-4a0c-9aad-49ec4a14c19c",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T20:11:45.762351+00:00",
+    "raw_path": "images/56bb1aed-c4d7-4a0c-9aad-49ec4a14c19c_raw.jpg",
+    "processed_path": "processed/56bb1aed-c4d7-4a0c-9aad-49ec4a14c19c_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "5120d063-5038-4ed3-8716-c80e7d2f9e64",
+    "node_id": "holder-vn-02",
+    "captured_at": "2026-04-03T20:11:45.762351+00:00",
+    "raw_path": "images/5120d063-5038-4ed3-8716-c80e7d2f9e64_raw.jpg",
+    "processed_path": "processed/5120d063-5038-4ed3-8716-c80e7d2f9e64_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "c33123a9-580a-4fe0-a46d-6608b7915412",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:11:45.762351+00:00",
+    "raw_path": "images/c33123a9-580a-4fe0-a46d-6608b7915412_raw.jpg",
+    "processed_path": "processed/c33123a9-580a-4fe0-a46d-6608b7915412_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "cdba04ea-9bc3-47d0-b3c5-19105b0492f1",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T20:55:52.621642+00:00",
+    "raw_path": "images/cdba04ea-9bc3-47d0-b3c5-19105b0492f1_raw.jpg",
+    "processed_path": "processed/cdba04ea-9bc3-47d0-b3c5-19105b0492f1_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "3a7c94c5-c1d7-428b-af79-0a62d79f03d4",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T20:55:52.621642+00:00",
+    "raw_path": "images/3a7c94c5-c1d7-428b-af79-0a62d79f03d4_raw.jpg",
+    "processed_path": "processed/3a7c94c5-c1d7-428b-af79-0a62d79f03d4_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "72f678f7-2264-4f5c-8596-8e6f63a52b72",
+    "node_id": "holder-vn-02",
+    "captured_at": "2026-04-03T20:55:52.621642+00:00",
+    "raw_path": "images/72f678f7-2264-4f5c-8596-8e6f63a52b72_raw.jpg",
+    "processed_path": "processed/72f678f7-2264-4f5c-8596-8e6f63a52b72_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "9df16bd9-76b2-4944-a00f-261ffd041ede",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:55:52.621642+00:00",
+    "raw_path": "images/9df16bd9-76b2-4944-a00f-261ffd041ede_raw.jpg",
+    "processed_path": "processed/9df16bd9-76b2-4944-a00f-261ffd041ede_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "6fc3f84d-f037-4696-a6a9-b08688761f70",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T20:55:54.267820+00:00",
+    "raw_path": "images/6fc3f84d-f037-4696-a6a9-b08688761f70_raw.jpg",
+    "processed_path": "processed/6fc3f84d-f037-4696-a6a9-b08688761f70_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "c57b3086-e17b-4212-98f6-f4fce40cabb7",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T20:55:54.267820+00:00",
+    "raw_path": "images/c57b3086-e17b-4212-98f6-f4fce40cabb7_raw.jpg",
+    "processed_path": "processed/c57b3086-e17b-4212-98f6-f4fce40cabb7_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "eadfe9e3-0be5-4e50-b6d9-a7cb5197c5eb",
+    "node_id": "holder-vn-02",
+    "captured_at": "2026-04-03T20:55:54.267820+00:00",
+    "raw_path": "images/eadfe9e3-0be5-4e50-b6d9-a7cb5197c5eb_raw.jpg",
+    "processed_path": "processed/eadfe9e3-0be5-4e50-b6d9-a7cb5197c5eb_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "96163688-4040-459d-ba77-b4dfcb3b47a1",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:55:54.267820+00:00",
+    "raw_path": "images/96163688-4040-459d-ba77-b4dfcb3b47a1_raw.jpg",
+    "processed_path": "processed/96163688-4040-459d-ba77-b4dfcb3b47a1_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "10f87be3-98f4-47dd-9e36-2af8a626ecbe",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:56:58.896823+00:00",
+    "raw_path": "images/10f87be3-98f4-47dd-9e36-2af8a626ecbe_raw.jpg",
+    "processed_path": "processed/10f87be3-98f4-47dd-9e36-2af8a626ecbe_processed.jpg",
+    "detection_count": 2,
+    "source": "contributed"
+  },
+  {
+    "id": "b4793357-d6b1-4794-9a39-4e82dbc53194",
+    "node_id": "node-gamma",
+    "captured_at": "2026-04-03T20:58:09.427929+00:00",
+    "raw_path": "images/b4793357-d6b1-4794-9a39-4e82dbc53194_raw.jpg",
+    "processed_path": "processed/b4793357-d6b1-4794-9a39-4e82dbc53194_processed.jpg",
+    "detection_count": 2,
+    "source": "contributed"
+  },
+  {
+    "id": "5659af28-2018-40ad-b964-f8477d55ca68",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T20:59:44.487545+00:00",
+    "raw_path": "images/5659af28-2018-40ad-b964-f8477d55ca68_raw.jpg",
+    "processed_path": "processed/5659af28-2018-40ad-b964-f8477d55ca68_processed.jpg",
+    "detection_count": 0,
+    "source": "contributed"
+  },
+  {
+    "id": "b1d67fdc-b501-46ed-b872-5dbbe6fcd44b",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T21:00:04.814979+00:00",
+    "raw_path": "images/b1d67fdc-b501-46ed-b872-5dbbe6fcd44b_raw.jpg",
+    "processed_path": "processed/b1d67fdc-b501-46ed-b872-5dbbe6fcd44b_processed.jpg",
+    "detection_count": 2,
+    "source": "contributed"
+  },
+  {
+    "id": "d34f3c8f-eb31-4850-a3fa-539608adc50c",
+    "node_id": "node-gamma",
+    "captured_at": "2026-04-03T21:00:35.415984+00:00",
+    "raw_path": "images/d34f3c8f-eb31-4850-a3fa-539608adc50c_raw.webp",
+    "processed_path": "processed/d34f3c8f-eb31-4850-a3fa-539608adc50c_processed.jpg",
+    "detection_count": 40,
+    "source": "contributed"
+  },
+  {
+    "id": "0e8be8ad-f9c3-4871-a0d2-a85a5e49af09",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T21:06:00.127472+00:00",
+    "raw_path": "images/0e8be8ad-f9c3-4871-a0d2-a85a5e49af09_raw.jpg",
+    "processed_path": "processed/0e8be8ad-f9c3-4871-a0d2-a85a5e49af09_processed.jpg",
+    "detection_count": 1,
+    "source": "contributed"
+  },
+  {
+    "id": "082c1fe4-c2ae-42e3-afd7-b4667b596b49",
+    "node_id": "node-alpha",
+    "captured_at": "2026-04-03T21:10:00.968288+00:00",
+    "raw_path": "images/082c1fe4-c2ae-42e3-afd7-b4667b596b49_raw.jpg",
+    "processed_path": "processed/082c1fe4-c2ae-42e3-afd7-b4667b596b49_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "97baed72-718f-4341-8d1b-2fcebd4c4ebf",
+    "node_id": "node-beta",
+    "captured_at": "2026-04-03T21:10:00.968288+00:00",
+    "raw_path": "images/97baed72-718f-4341-8d1b-2fcebd4c4ebf_raw.jpg",
+    "processed_path": "processed/97baed72-718f-4341-8d1b-2fcebd4c4ebf_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "9e2f40a9-19bf-427b-9452-aa8102f67fa0",
+    "node_id": "holder-vn-02",
+    "captured_at": "2026-04-03T21:10:00.968288+00:00",
+    "raw_path": "images/9e2f40a9-19bf-427b-9452-aa8102f67fa0_raw.jpg",
+    "processed_path": "processed/9e2f40a9-19bf-427b-9452-aa8102f67fa0_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "bc082783-fe5a-4d06-b166-c5e26dc29821",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T21:10:00.968288+00:00",
+    "raw_path": "images/bc082783-fe5a-4d06-b166-c5e26dc29821_raw.jpg",
+    "processed_path": "processed/bc082783-fe5a-4d06-b166-c5e26dc29821_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "2ed34a5e-1d3d-4a35-9281-1316db20d0ca",
+    "node_id": "node-gamma",
+    "captured_at": "2026-04-03T21:10:00.968288+00:00",
+    "raw_path": "images/2ed34a5e-1d3d-4a35-9281-1316db20d0ca_raw.jpg",
+    "processed_path": "processed/2ed34a5e-1d3d-4a35-9281-1316db20d0ca_processed.jpg",
+    "detection_count": 1
+  },
+  {
+    "id": "880e693c-a20d-4eca-b31c-4451a8c5240b",
+    "node_id": "node-sigma",
+    "captured_at": "2026-04-03T21:10:30.317367+00:00",
+    "raw_path": "images/880e693c-a20d-4eca-b31c-4451a8c5240b_raw.jpeg",
+    "processed_path": "processed/880e693c-a20d-4eca-b31c-4451a8c5240b_processed.jpg",
+    "detection_count": 10,
+    "source": "contributed"
+  }
+]
