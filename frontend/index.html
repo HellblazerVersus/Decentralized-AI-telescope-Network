@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAITN - Decentralized AI Telescope Network</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg-orbit"></div>
+  <header class="hero">
+    <h1>DAITN - Decentralized AI Telescope Network</h1>
+    <p>Local simulation of distributed telescopes with OpenCV-based object detection.</p>
+  </header>
+
+  <nav class="navbar">
+    <button class="nav-btn active" data-page="nodes">🔭 Nodes</button>
+    <button class="nav-btn" data-page="capture">📡 Capture</button>
+    <button class="nav-btn" data-page="map">🌍 Map</button>
+    <button class="nav-btn" data-page="gallery">🖼️ Gallery</button>
+    <button class="nav-btn" data-page="detections">✨ Detections</button>
+    <button class="nav-btn" data-page="theory">📘 Theory</button>
+  </nav>
+
+  <main class="dashboard">
+    <section class="page active" id="nodes-page" data-page="nodes">
+      <div class="panel">
+        <h2>Telescope Node Status</h2>
+        <p class="page-note">What you gain here: a quick scan of active and contributed telescope nodes, plus at-a-glance detection status.</p>
+        <div id="nodes" class="node-grid"></div>
+      </div>
+    </section>
+
+    <section class="page" id="capture-page" data-page="capture">
+      <div class="panel">
+        <h2>Live Capture & Contribution</h2>
+        <p class="page-note">What you gain here: one place to trigger simulated capture, upload your own sky image, and register your location automatically with GPS.</p>
+        <button id="capture-btn" class="capture-btn">Capture From Active Nodes</button>
+        <p id="capture-status" class="muted">Waiting for capture.</p>
+
+        <h3>Contribute Telescope Image</h3>
+        <form id="contribute-form" class="contribute-form">
+          <div class="form-row">
+            <label for="owner">Astronomer / Holder</label>
+            <input id="owner" name="owner" type="text" required placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="node-id">Node ID</label>
+            <input id="node-id" name="node_id" type="text" required placeholder="holder-node-01" />
+          </div>
+          <div class="form-row">
+            <button id="gps-btn" type="button" class="capture-btn" style="width: 100%; margin-bottom: 0.3rem;">📍 Get GPS Location</button>
+            <p id="gps-status" class="muted" style="font-size: 0.82rem; margin: 0.3rem 0 0;">Click to enable GPS tracking</p>
+          </div>
+          <input id="latitude" name="latitude" type="hidden" />
+          <input id="longitude" name="longitude" type="hidden" />
+          <div class="form-row">
+            <label for="image">Sky Image</label>
+            <input id="image" name="image" type="file" accept="image/*" required />
+          </div>
+          <button type="submit" class="capture-btn">Upload and Detect</button>
+        </form>
+        <p id="contribute-status" class="muted">No contributed images yet.</p>
+      </div>
+    </section>
+
+    <section class="page" id="map-page" data-page="map">
+      <div class="panel">
+        <h2>Network Map</h2>
+        <p class="page-note">What you gain here: a draggable world view that places telescope nodes by latitude and longitude so you can understand the network geographically.</p>
+        <div class="map-toolbar">
+          <p class="legend">Drag to pan, use mouse wheel to zoom, and press reset if you get lost.</p>
+          <button id="map-reset-btn" class="capture-btn" type="button">Reset View</button>
+        </div>
+        <div class="map-stage">
+          <canvas id="world-map" width="920" height="430"></canvas>
+        </div>
+        <p class="legend">Green: active | Gray: inactive | Orange glow: recent detection</p>
+      </div>
+    </section>
+
+    <section class="page" id="gallery-page" data-page="gallery">
+      <div class="panel">
+        <h2>Image Gallery</h2>
+        <p class="page-note">What you gain here: a visual archive of captured skies with a direct download option for each processed image.</p>
+        <div id="gallery" class="gallery"></div>
+      </div>
+    </section>
+
+    <section class="page" id="detections-page" data-page="detections">
+      <div class="panel">
+        <h2>Detection Results</h2>
+        <p class="page-note">What you gain here: a compact list of detected anomalies, each linked to its processed image for quick download or review.</p>
+        <div id="detections" class="detection-list"></div>
+      </div>
+    </section>
+
+    <section class="page" id="theory-page" data-page="theory">
+      <div class="panel theory-panel">
+        <h2>Theory: How to Make DAITN User Friendly</h2>
+        <p class="page-note">What you gain here: practical guidance on how the dashboard is organized and why each interaction is designed to reduce friction.</p>
+        <p class="theory-intro">
+          A user-friendly telescope network should reduce effort, explain what is happening, and keep actions
+          obvious. The interface below is designed around these principles.
+        </p>
+
+        <div class="theory-grid">
+          <article class="theory-card">
+            <h3>1. Keep one primary action per page</h3>
+            <p>
+              Each page should have a clear purpose. For example, the Capture page focuses on uploading and
+              capturing, while the Map page only shows geospatial information.
+            </p>
+          </article>
+
+          <article class="theory-card">
+            <h3>2. Use clear feedback</h3>
+            <p>
+              Show progress messages for GPS lookup, image upload, and detection results so users know the app is
+              working and do not retry unnecessarily.
+            </p>
+          </article>
+
+          <article class="theory-card">
+            <h3>3. Reduce typing</h3>
+            <p>
+              Auto-fill location with GPS tracking, pre-validate inputs, and reuse saved node data so contributors do
+              less manual work.
+            </p>
+          </article>
+
+          <article class="theory-card">
+            <h3>4. Make navigation simple</h3>
+            <p>
+              A top navigation bar with labeled pages is easier than a single crowded screen. Users can jump directly
+              to nodes, map, gallery, or theory.
+            </p>
+          </article>
+
+          <article class="theory-card">
+            <h3>5. Keep visual hierarchy obvious</h3>
+            <p>
+              Use strong contrast, consistent card layout, and a single accent color for active states and detections.
+              Important items should be easy to scan at a glance.
+            </p>
+          </article>
+
+          <article class="theory-card">
+            <h3>6. Support accessibility and mobile use</h3>
+            <p>
+              Labels, large click targets, responsive cards, and readable spacing help both desktop and mobile users
+              complete tasks without friction.
+            </p>
+          </article>
+        </div>
+
+        <div class="theory-callout">
+          <strong>Practical rule:</strong> if a step can be automated, automate it. If a step is necessary, explain it
+          right when the user needs it.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
